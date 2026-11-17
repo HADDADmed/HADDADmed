@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 290" width="860" role="img" aria-label="Mohammed Haddad, AI and Software Engineer. m0 squared.">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:18px}
+.ts{fill:#5c5c5c}.tx{fill:#d0d0d0}.ok{fill:#5c5c5c;opacity:0;animation:in .2s forwards}
+.l{opacity:0;animation:in .25s forwards}
+.big{font-size:34px;font-weight:700;fill:#fff}.g{fill:#3df2b4}.sub{fill:#9a9a9a;font-size:17px}
+.caret{fill:#3df2b4;animation:blink .9s steps(1) infinite}
+@keyframes in{to{opacity:1}}@keyframes blink{50%{opacity:0}}
+</style>
+<rect width="860" height="290" rx="14" fill="#000"/>
+<circle cx="24" cy="20" r="5" fill="#ef6a5e"/><circle cx="42" cy="20" r="5" fill="#f5bd4f"/><circle cx="60" cy="20" r="5" fill="#61c554"/>
+<g class="l" style="animation-delay:0.50s"><text x="34" y="58" class="ts">[  0.00]</text><text x="128" y="58" class="tx">boot m0²</text><text x="227" y="58" class="ok" style="animation-delay:1.05s">ok</text></g>
+<g class="l" style="animation-delay:1.25s"><text x="34" y="88" class="ts">[  0.41]</text><text x="128" y="88" class="tx">load 3D LiDAR SLAM · sensor fusion</text><text x="511" y="88" class="ok" style="animation-delay:1.80s">ok</text></g>
+<g class="l" style="animation-delay:2.00s"><text x="34" y="118" class="ts">[  0.83]</text><text x="128" y="118" class="tx">load computer vision · deep learning</text><text x="532" y="118" class="ok" style="animation-delay:2.55s">ok</text></g>
+<g class="l" style="animation-delay:2.75s"><text x="34" y="148" class="ts">[  1.27]</text><text x="128" y="148" class="tx">load 3D web · full-stack · devops</text><text x="500" y="148" class="ok" style="animation-delay:3.30s">ok</text></g>
+<g class="l" style="animation-delay:3.50s"><text x="34" y="178" class="ts">[  1.62]</text><text x="128" y="178" class="tx">place camera</text><text x="271" y="178" class="ok" style="animation-delay:4.05s">ok</text></g>
+<g class="l" style="animation-delay:4.25s">
+<text x="34" y="240" class="big">Mohammed Haddad <tspan class="g">· m0²</tspan></text>
+<text x="34" y="270" class="sub">AI &amp; Software Engineer · robots that see in 3D, and the web that shows it</text>
+<rect x="778" y="255" width="10" height="19" class="caret"/>
+</g>
+</svg>
