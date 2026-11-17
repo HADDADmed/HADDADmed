@@ -25,8 +25,6 @@
 
 I build the software that lets a vehicle understand a street, and then the web that shows it to people.
 
-LiDAR SLAM. Sensor calibration. Deep-learning perception on GPU. 3D web platforms. One person, from the sensor rig on the roof to the pixel on your laptop.
-
 > *Go back to the base state. Then square it.*
 
 ---
@@ -34,69 +32,72 @@ LiDAR SLAM. Sensor calibration. Deep-learning perception on GPU. 3D web platform
 ## Experience
 
 ### Prod'AIR · AI & Software Engineer
-*Marrakesh · Feb 2025 → now · joined as an end-of-studies intern, hired full-time four months later*
 
-I engineered a **city-scale urban digital twin** end to end: a car drives a street, and the city gets a georeferenced, labelled 3D model of it.
+A **city-scale urban digital twin**, end to end: a car drives a street, and the city gets a labelled 3D model of it.
 
-| What | How | Result |
-|---|---|---|
-| **Vehicle software** | ROS 2 on a Jetson Orin · 2 LiDARs, stereo cameras, IMUs, RTK GNSS | 97.7 hours and 6.33 TB over 48 field runs |
-| **Localization** | 8 SLAM engines benchmarked → FAST-LIO2 + GTSAM pose graph | 13.9 cm median error |
-| **Calibration** | 15 calibrations on 6 rigs, each checked by an independent metric | reprojection error 29.8 → 8.8 px |
-| **Time sync** | gyro cross-correlation, then PPS hardware sync | 50 ms → 3 ms |
-| **Perception** | 5 models exported to ONNX, served as TensorRT engines | 350 → 136 ms per frame, on ~2 million images |
-| **3D web** | Next.js · CesiumJS · PostGIS · 3D Tiles | 70 billion points streamed to an ordinary laptop |
-| **AI assistant** | an MCP server over the city's data | ask the digital twin in plain language |
+- **Vehicle software:** ROS 2 on a Jetson Orin, with 2 LiDARs, stereo cameras, IMUs and RTK GNSS
+- **Localization:** 8 SLAM engines benchmarked, then FAST-LIO2 with a GTSAM pose graph
+- **Calibration and time sync:** cameras, LiDARs and IMUs across the fleet
+- **Perception:** 5 deep-learning models served as TensorRT engines
+- **3D web:** billions of points streamed to an ordinary laptop
+- **AI assistant:** an MCP server, to ask the digital twin in plain language
 
 ### Before that
 
-| When | Where | What |
-|---|---|---|
-| **2025** | Keiken Digital Solutions · Casablanca | FinGhadi, an AI service that ranks nearby activities from location and live weather |
-| **2024** | STINDUS · Tangier | Every feature of a B2B quotation platform · REST → GraphQL · CI/CD on GCP |
-| **2023** | System Base · Tangier | TicketFlow, an internal ticketing system · Bash on self-hosted Linux |
-| **2025** | FST Tangier | Engineering degree, Software & Intelligent Systems |
+- **Keiken Digital Solutions:** an AI recommendation service
+- **STINDUS:** a B2B quotation platform, full-stack
+- **System Base:** an internal ticketing system
 
 ---
+
+<div align="center">
 
 ## The robot knows all my components
 
-<img align="left" src="./assets/robot.png" alt="The m0² robot" width="74">
+<img src="./assets/robot.png" alt="The m0² robot" width="90">
 
-> *I'm the m0squared robot. I'm autonomous. Made by m0².*<br>
-> `sense → localize → perceive → plan → act`
+*I'm the m0squared robot. I'm autonomous. Made by m0².*
 
-<br clear="both">
+`sense → localize → perceive → plan → act`
+
+</div>
 
 | Layer | Parts |
 |---|---|
-| **Robotics & SLAM** | ROS 2 · FAST-LIO2 · LIO-SAM · ORB-SLAM3 · GTSAM · camera, LiDAR and IMU calibration · PPS time sync · RTK GNSS · Jetson Orin |
-| **Vision & AI** | PyTorch · Mask2Former · Mask R-CNN · OpenCV · TensorRT · ONNX · CUDA · LLMs · MCP · RAG |
-| **3D & GIS** | Open3D · PDAL · 3D Tiles · Three.js · CesiumJS · MapLibre · deck.gl · PostGIS · QGIS · Blender |
-| **Code** | Python · C++ · TypeScript · JavaScript · Go · SQL · Bash |
-| **Software & cloud** | FastAPI · Node.js · Next.js · React · GraphQL · PostgreSQL · MongoDB · Redis · Docker · Kubernetes · GitHub Actions · Linux · GCP · AWS |
+| **Robotics & SLAM** | ROS 2 · FAST-LIO2 · LIO-SAM · ORB-SLAM3 · GTSAM pose graphs · EKF · RTK GNSS / NTRIP · Jetson Orin |
+| **Calibration** | camera intrinsics · camera to LiDAR · LiDAR to LiDAR · LiDAR to IMU · targetless calibration · ChArUco boards · PnP · lever-arm correction · PPS time sync |
+| **Vision & AI** | PyTorch · Mask2Former · Mask R-CNN · segmentation · detection · multi-object tracking · OpenCV · TensorRT · ONNX · CUDA · LLMs · MCP · RAG |
+| **3D & GIS** | Open3D · PDAL · LAS/LAZ point clouds · 3D Tiles · photogrammetry · Three.js · React Three Fiber · WebGL · CesiumJS · MapLibre · deck.gl · PostGIS · QGIS · Blender |
+| **Code** | Python · C++ · TypeScript · JavaScript · Go · Java · SQL · Bash · CUDA |
+| **Full-stack** | React · Next.js · Angular · Vue.js · Node.js · Fastify · Spring Boot · FastAPI · GraphQL · PostgreSQL · MongoDB · Redis |
+| **DevOps & cloud** | Docker · Podman · Kubernetes · K3s · Helm · GitHub Actions CI/CD · Prometheus · Grafana · Linux · GCP · AWS |
+
+---|
+| **Robotics & SLAM** | ROS 2 · FAST-LIO2 · GTSAM · sensor calibration · RTK GNSS · Jetson Orin |
+| **Vision & AI** | PyTorch · OpenCV · TensorRT · ONNX · CUDA · LLMs · MCP |
+| **3D & GIS** | Open3D · PDAL · Three.js · CesiumJS · PostGIS · Blender |
+| **Code** | Python · C++ · TypeScript · Go · SQL · Bash |
+| **Software & cloud** | FastAPI · Node.js · Next.js · React · PostgreSQL · Docker · Kubernetes · GCP · AWS |
 
 ---
+
+<div align="center">
 
 ## Along the way
 
-| | |
-|---|---|
-| 🥇 | **1st place, N7Challenge**, national AI hackathon |
-| 🥉 | **3rd place, ITDAYZ**, IoT & AI competition |
-| 🥇 | **Top English Speaker**, FST Tangier |
-| 🎤 | **Main exhibitor, GITEX Africa 2025**, with the digital-twin prototype vehicle |
-| 📦 | **[m0squared-indicator](https://www.npmjs.com/package/m0squared-indicator)**, an open-source usage HUD for AI coding agents |
+🥇 **1st place, N7Challenge**, national AI hackathon
 
-> I also arbitrate chess matches, ran a theatre club, and once played a young French volunteer in a film about de Gaulle.
+🥉 **3rd place, ITDAYZ**, IoT & AI competition
 
----
+🥇 **Top English Speaker**, FST Tangier
 
-## Why m0²?
+🎤 **Main exhibitor, GITEX Africa 2025**
 
-In physics, **m₀** is the mass of a thing when it is perfectly still. The base state. The part that doesn't change.
+📦 **[m0squared-indicator](https://www.npmjs.com/package/m0squared-indicator)**, open source on npm
 
-Every project starts there. Then it gets squared.
+*Also a chess arbiter, a theatre club president, and once an actor in a film about de Gaulle.*
+
+</div>
 
 ---
 
