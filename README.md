@@ -1,10 +1,7 @@
 <div align="center">
-
-<img src="./assets/boot.svg" alt="Mohammed Haddad · m0² · AI & Software Engineer" width="740">
-
-<br>
-
 <img src="./assets/duo.png" alt="A small 3D me in an m0² shirt, and the m0² robot" width="330">
+<br>
+<img src="./assets/boot.svg" alt="Mohammed Haddad · m0² · AI & Software Engineer" width="740">
 
 ### **Mohammed Haddad** · m0²
 
